@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Enlightenment</title>
+    
+ <meta name="title" content=" 20 How to Parent an Object to a Bone">
+
+<meta name="author" content="StarsInDust ">
+<meta name="Designer" content="StarsInDust ">
+
+<meta name="keywords" content="How to Parent an Object to a Bone, Blender, 3D Modeling, Animation, Graphic Art "/>
+
+
+<meta name="description" content="This article explains how to Parent an Object to a Bone in Blender/>
+
+<meta name="category" content="How to Parent an Object to a Bone, Blender, 3D Modeling, Animation, Graphic Art">
+
+<meta name="rating" content="General">
+
+
+<meta name="robots" content="index,follow" />
+
+<meta name="revised" content="Sunday, December 20, 2026" />
+
+<meta name="url" content="https://starsindust.github.io/Enlightenment/Articles/2027/4_Blender_Tips_and_Tricks-Continued/20_How_to_Parent_an_Object_to_a_Bone/20_How__to_Parent_an_Object_to_a_Bone.html">
+  
+ 
+ 
+    
+    
+    <link rel="shortcut icon" href="../../../../Images/favicon.ico" type="image/x-icon">
+
+
+    
+
+<link href="../../../../CSS/myStyles.css" rel="stylesheet" type="text/css">
+<link href="../../../../CSS/DarkOnLight.css" rel="stylesheet" type="text/css">
+
+
+<style type="text/css">
+  /* Add custom styles here if needed */
+</style>
+
+
+<style type="text/css">
+<!--
+span.BoldRedChar {
+font-family:"Times New Roman",serif;
+color:red;
+font-weight:bold;
+}
+-->
+</style>
+</head>
+
+
+<body>
+
+<div class="wrapper">
+<header class="header">
+    <meta name="description" content="Learn web design fundamentals in this tutorial.">Header</header>
+  
+  <ul class="navigation">
+   <li><a href="../../../../index.html" class="active"title="Home">Home</a></li>
+  <li><a href="../../../../Articles-This-Week.html" class="active"title="Articles This Week">&#9729;</a></li>
+  <li><a href="../../../../Articles-By-Year.html" title= "Articles By Year">Articles By Year</a></li>
+  <li><a href="../../../../About.html" title="About">About</a></li>
+</ul>
+
+<div class = "backgroundBlack"> <p class="h2Silver"><span class="h2Gold"><span class="h2Gold">~Articles This Week~</span></span></p></div>
+
+<article class="main">
+  
+  
+  
+  <!--Main Article -->
+  
+  <p class="h2Black" >~20 How to Parent an Object to a Bone~</p>
+  
+  
+  <p class="author">By StarsInDust</p> 
+  
+   <p class="articleDate" style="text-align:right" >1/25/2027</p>
+   
+<p>&nbsp;</p>
+<img src="Images/1.png" width="317" height="265">
+<p class="MsoNormal">Last week, we were working with the mirrored side of an object and discovered that our fingernails were flying all over the place. But what about the original side of our model? If we haven't established a relationship between the fingernails and the fingers, we encounter much the same problem. Every time we move our character in Pose Mode, our unattached fingernails seem to have a mind of their own.</p>
+<p class="MsoNormal" style="margin-top:24.0pt;margin-right:0in;margin-bottom:12.0pt;margin-left:0in;page-break-after:avoid;"><strong><span style="line-height:115%; font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">Pose Mode, Fingernails lose their mind.</span></strong></p>
+<img src="Images/2.png" width="300" height="284">
+<p class="MsoNormal">A join would work here; but, the reason why we are choosing  another method is because we want the fingernail to be their own object. This  way they can be modeled separately. But we still need these nails to stay in  place, when the fingers move, and not deform with the skin.</p>
+<p class="MsoNormal">  And besides, joining  will not magically give these fingernails their correct weight. So, instead of using  a join method for these nails. We are going to tell the fingernails to follow  the top fingerbone of each of the fingers.</p>
+<p class="MsoNormal" style="margin-top:24.0pt;margin-right:0in;margin-bottom:12.0pt;margin-left:0in;page-break-after:avoid;"><strong><span style="font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">Who&rsquo;s Your Daddy?</span></strong></p>
+<p class="MsoNormal">Ok, time for a bit of parenting. We are going to make the  top finger bone, the Daddy, and the nail will be the child.</p>
+<p class="MsoNormal"><strong><span style="line-height:115%; font-family:'Times New Roman',serif; font-size:12.0pt; color:red; ">Watch it</span></strong>-We are working with an  object and an armature. So, we cannot parent things like we normally do.</p>
+<ol start="1" type="1">
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Go to <strong>Object       Mode</strong>. </span></li>
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Select the <strong>fingernail       first</strong>. That's the child. </span></li>
+</ol>
+<p class="MsoNormal" style="line-height:normal;"><strong><span style="font-family:'Times New Roman',serif; font-size:12.0pt; color:red; ">Watch it-</span></strong><span style="font-family:'Times New Roman',serif; font-size:12.0pt; "> After selecting the armature, and then trying to select the nail. The  male character in this project, may attempt to hitch a ride in the selection. A  simple ctrl-Z will unselect him and leave your two selections intact.</span></p>
+<img src="Images/3.png" width="348" height="346">
+<ol start="3" type="1">
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Then <strong>Shift-select       the Armature</strong>. That's Daddy's house. </span></li>
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Switch the       Armature into <strong>Pose Mode</strong>. </span></li>
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Select the <strong>fingertip       bone</strong> that belongs to that nail. </span></li>
+</ol>
+<img src="Images/4.png" width="151" height="216">
+<ol start="6" type="1">
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Press <strong>Ctrl +       P</strong>. </span></li>
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Choose <strong>Bone</strong> (or <strong>Bone Relative</strong>, depending on whether we need to preserve the       nail's current transform—which we almost certainly do). </span></li>
+</ol>
+<img src="Images/5.png" width="503" height="402">
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span class="BoldRedChar"><span style="font-size:12.0pt; ">WATCH IT:</span></span><span style="font-family:'Times New Roman',serif; font-size:12.0pt; "> don't choose <strong>Armature Deform</strong> here. That's the weight/deformation road, and we're deliberately taking the <strong>rigid-object-following-one-bone</strong> road.</span></p>
+<p class="MsoNormal" style="margin-top:24.0pt;margin-right:0in;margin-bottom:12.0pt;margin-left:0in;page-break-after:avoid;"><strong><span style="font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">To Check for the  Nail&rsquo;s Parent</span></strong></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">To check for the Parent of the nail, if it is not listening. Go back to <strong>Object</strong> Mode. Select the nail. Go to the <strong>Object</strong> property</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<img src="Images/6.png" width="439" height="514">
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Test that index finger in pose mode to see if the nail follows the  finger, after parenting.</span></p>
+<img src="Images/7.png" width="241" height="196">
+<p class="MsoNormal"><span style="line-height:115%; font-family:'Times New Roman',serif; font-size:12.0pt; ">If you had armature, and corrective smooth on as  modifiers you can remove them. The nails do not need them.</span></p>
+<p class="MsoNormal"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Now do the other 5 fingers just like that one.</span></p>
+<p class="MsoNormal"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">And now we have no floating Nails</span></p>
+<img src="Images/8.png" width="325" height="292">
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">&nbsp;</p>
+
+
+
+
+
+</article>
+
+  
+<footer class="footer"> ~ by StarsInDust ~  &#169 2023 –
+<script type="text/javascript" src="../../../../JavaScript/FooterYearlyDate.js">
+</script></footer>
+
+
+  <script type="text/javascript" src="../../../../JavaScript/responsiveImage.js">
+</script>   
+       
+</body>
+</html>
