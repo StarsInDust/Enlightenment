@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Enlightenment</title>
+    
+  <meta name="title" content=" 21 Using Python to Detect Hidden Naming Errors ">
+
+<meta name="author" content="StarsInDust ">
+<meta name="Designer" content="StarsInDust ">
+
+<meta name="keywords" content=" Making sure your Names in Blender Match exactly, Blender, 3D Modeling, Animation, Graphic Art "/>
+
+
+<meta name="description" content="This article explains how to Make sure your Names in Blender Match exactly />
+
+<meta name="category" content=" Make sure your Names in Blender Match exactly, Blender, 3D Modeling, Animation, Graphic Art">
+
+<meta name="rating" content="General">
+
+
+<meta name="robots" content="index,follow" />
+
+<meta name="revised" content="Tuesday, December 22, 2026" />
+
+<meta name="url" content="https://starsindust.github.io/Enlightenment/Articles/2027/4_Blender_Tips_and_Tricks-Continued/21_Using_Python_to_Detect_Naming_Errors/21_Using_Python_to_Detect_Naming_Errors.html">
+ 
+ 
+ 
+    
+    
+    <link rel="shortcut icon" href="../../../../Images/favicon.ico" type="image/x-icon">
+
+
+    
+
+<link href="../../../../CSS/myStyles.css" rel="stylesheet" type="text/css">
+<link href="../../../../CSS/DarkOnLight.css" rel="stylesheet" type="text/css">
+
+
+<style type="text/css">
+  /* Add custom styles here if needed */
+</style>
+
+
+<style type="text/css">
+<!--
+span.BoldRedChar {
+font-family:"Times New Roman",serif;
+color:red;
+font-weight:bold;
+}
+-->
+</style>
+</head>
+
+
+<body>
+
+<div class="wrapper">
+<header class="header">
+    <meta name="description" content="Learn web design fundamentals in this tutorial.">Header</header>
+  
+  <ul class="navigation">
+   <li><a href="../../../../index.html" class="active"title="Home">Home</a></li>
+  <li><a href="../../../../Articles-This-Week.html" class="active"title="Articles This Week">&#9729;</a></li>
+  <li><a href="../../../../Articles-By-Year.html" title= "Articles By Year">Articles By Year</a></li>
+  <li><a href="../../../../About.html" title="About">About</a></li>
+</ul>
+
+<div class = "backgroundBlack"> <p class="h2Silver"><span class="h2Gold"><span class="h2Gold">~Articles This Week~</span></span></p></div>
+
+<article class="main">
+  
+  
+  
+  <!--Main Article -->
+  
+  <p class="h2Black" >21 Using Python to Detect Hidden Naming Errors </p>
+  
+  
+  <p class="author">By StarsInDust</p> 
+  
+   <p class="articleDate" style="text-align:right" >2/1/2027</p>
+   
+<p>&nbsp;</p>
+<img src="Images/1.png" width="294" height="264">
+<p class="MsoNormal">Sometimes two names appear to be correct in Blender's  interface, but an invisible character, such as a trailing space, can prevent  Blender from recognizing a matching pair.</p>
+<p class="MsoNormal">This can be particularly troublesome when working with  mirrored vertex groups.</p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="line-height:115%; font-size:12.0pt; ">Watch It!</span></span><strong> — Check  Before You Modify!</strong></p>
+<p class="MsoNormal">Before deleting, duplicating, renaming, or modifying vertex  groups to correct a weight painting problem, first verify the exact names of  the bones and their corresponding vertex groups.</p>
+<p class="MsoNormal">An invisible character, such as a trailing space, can  interfere with Blender's ability to recognize matching names and produce  symptoms that resemble incorrect weight painting.</p>
+<p class="MsoNormal">Perform this simple, read-only Python diagnostic test before  attempting more complicated repairs. You may discover that your original weight  painting does not need to be modified at all.</p>
+<p class="MsoNormal">&nbsp;</p>
+<h1 class="h1_Blue">Open Blender's Python Console</h1>
+<ol style="margin-top:0in;" start="1" type="1">
+  <li class="MsoNormal">Select       the object you wish to investigate.</li>
+</ol>
+<p class="MsoNormal">The mesh object must be active.</p>
+<img src="Images/2.png" width="208" height="169">
+<ol style="margin-top:0in;" start="2" type="1">
+  <li class="MsoNormal">Hover       your mouse over the 3D Viewport.</li>
+  <li class="MsoNormal">Press       Shift + F4 to open the Python Console.</li>
+</ol>
+<h1 class="h1_Blue">&nbsp;</h1>
+<h1 class="h1_Blue">Reveal the Exact Vertex Group Names</h1>
+<p class="MsoNormal">Enter each instruction as one continuous line and press  Enter.</p>
+<p class="MsoNormal">Enter the following Python instruction:</p>
+<p class="code">[repr(g.name) for g in bpy.context.object.vertex_groups if  &quot;hand&quot; in g.name.lower()]</p>
+<p class="code">&nbsp;</p>
+
+<img src="Images/3.png" width="640" height="68">
+<p class="MsoNormal">This instruction displays the stored names of vertex groups  containing the word &quot;hand,&quot; including spaces that may otherwise be  difficult to see.</p>
+<p class="MsoNormal">&nbsp;</p>
+<h1 class="h1_Blue">Count the Characters</h1>
+<p class="MsoNormal">To further investigate the names, enter:</p>
+<p class="code">[(g.name, len(g.name)) for g in bpy.context.object.vertex_groups  if g.name.lower().startswith(&quot;hand.&quot;)]</p>
+<p class="MsoNormal">In our example, Python returned:</p>
+<p class="MsoNormal">[('hand.L ', 7), ('hand.R', 6)]</p>
+<p><img src="Images/4.png" width="646" height="82"></p>
+<p class="MsoNormal">The name hand.L should contain six characters. Python  revealed seven, exposing an unwanted trailing space.</p>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="font-size:12.0pt; ">Watch It!</span></span> — Spaces  count as characters. A name that looks correct in Blender's interface may  contain an invisible space that interferes with name-based operations.</p>
+<p class="MsoNormal">Both Python instructions are read-only. They investigate the  stored information without changing the project.</p>
+<h3>Return to the 3D Viewport</h3>
+<p class="MsoNormal">Hover over the Python Console and press Shift + F5.</p>
+<h1 class="h1_Blue">&nbsp;</h1>
+<h1 class="h1_Blue">Using This Technique with Other Vertex Groups</h1>
+<p class="MsoNormal">You can reuse these Python instructions to investigate other  vertex group names. Simply replace &quot;hand&quot; or &quot;hand.&quot; in the  instructions with the lowercase name or beginning of the name you wish to  investigate.</p>
+<p class="MsoNormal">For example, you could search for &quot;foot&quot;,  &quot;thumb&quot;, or &quot;forearm&quot; instead.</p>
+<p class="MsoNormal"><strong>Correcting the Naming Error</strong></p>
+<p class="MsoNormal">In our example, the naming error originated in the bone name  itself.</p>
+<ol style="margin-top:0in;" start="1" type="1">
+  <li class="MsoNormal">Select       the Armature.</li>
+  <li class="MsoNormal">Enter       Edit Mode.</li>
+  <li class="MsoNormal">Select       the affected bone.</li>
+  <li class="MsoNormal">Press       F2 to open the Bone Name dialog.</li>
+  <li class="MsoNormal">Replace       the incorrect name with hand.L, making sure there are no unwanted spaces.</li>
+  <li class="MsoNormal">Press       Enter to confirm the correction.</li>
+</ol>
+<p class="MsoNormal">Removing the trailing space from the bone name corrected the  naming problem in our example.</p>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="font-size:12.0pt; ">Watch It!</span></span> — When  working with an armature, verify both the bone name and its corresponding  vertex group name. Correcting only the vertex group name could leave it  mismatched with the bone that controls it.</p>
+<img src="Images/5.png" width="340" height="393">
+<p class="BlueBolden">&nbsp;</p>
+<p class="h1_Blue"><strong>Verify the  Corrected Names</strong></p>
+<p class="MsoNormal">After correcting  the bone name, select the character's mesh and return to the Python Console.</p>
+<p class="MsoNormal">Run the  character-count instruction again to verify that the unwanted space has been  removed from the corresponding vertex group name.</p>
+<p class="MsoNormal">Both vertex group  names should now contain six characters.</p>
+<p class="code">[(g.name,  len(g.name)) for g in bpy.context.object.vertex_groups if  g.name.lower().startswith(&quot;hand.&quot;)]</p>
+<p class="code">&nbsp;</p>
+<img src="Images/6.png" width="373" height="114">
+<p class="MsoNormal">&nbsp;</p>
+<h1 class="h1_Blue">&nbsp;</h1>
+<h1 class="h1_Blue">Test in Pose Mode to make sure  Mesh Behaves</h1>
+<p class="MsoNormal"><strong>Test the Mesh in  Pose Mode</strong></p>
+<p class="MsoNormal">Select the Armature  and enter Pose Mode.</p>
+<p class="MsoNormal">Reproduce the pose  that originally caused the unwanted mesh deformation. Inspect the character to  ensure that the mesh follows the bones correctly, without unexpected stretching  or flying mesh.</p>
+<p class="MsoNormal">In our example,  correcting the hidden naming error resolved the deformation without requiring  any manual changes to the weight painting.</p>
+<img src="Images/7.png" width="527" height="351">
+
+<p class="MsoNormal">&nbsp;</p>
+<img src="Images/8.png" width="534" height="437"> </article>
+
+  
+<footer class="footer"> ~ by StarsInDust ~  &#169 2023 –
+<script type="text/javascript" src="../../../../JavaScript/FooterYearlyDate.js">
+</script></footer>
+
+
+  <script type="text/javascript" src="../../../../JavaScript/responsiveImage.js">
+</script>   
+       
+</body>
+</html>
