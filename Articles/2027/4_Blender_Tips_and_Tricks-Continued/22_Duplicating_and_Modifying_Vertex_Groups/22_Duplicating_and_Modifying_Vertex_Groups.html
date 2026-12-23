@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Enlightenment</title>
+    
+ <meta name="title" content=" 22 Duplicating and Modifying Vertex Groups">
+
+<meta name="author" content="StarsInDust ">
+<meta name="Designer" content="StarsInDust ">
+
+<meta name="keywords" content="Duplicating and Modifying Vertex Groups, Blender, 3D Modeling, Animation, Graphic Art "/>
+
+
+<meta name="description" content="This article explains how to Duplicate and Modify Vertex Groups in Blender/>
+
+<meta name="category" content="Duplicating and Modifying Vertex Groups, Blender, 3D Modeling, Animation, Graphic Art">
+
+<meta name="rating" content="General">
+
+
+<meta name="robots" content="index,follow" />
+
+<meta name="revised" content="Wednesday, December 23, 2026" />
+
+<meta name="url" content="https://starsindust.github.io/Enlightenment/2027/4_Blender_Tips_and_Tricks-Continued/22_Duplicating_and_Modifying_Vertex_Groups/22_Duplicating_and_Modifying_Vertex_Groups.html">
+  
+ 
+ 
+    
+    
+    <link rel="shortcut icon" href="../../../../Images/favicon.ico" type="image/x-icon">
+
+
+    
+
+<link href="../../../../CSS/myStyles.css" rel="stylesheet" type="text/css">
+<link href="../../../../CSS/DarkOnLight.css" rel="stylesheet" type="text/css">
+
+
+<style type="text/css">
+  /* Add custom styles here if needed */
+</style>
+
+
+<style type="text/css">
+<!--
+span.BoldRedChar {
+font-family:"Times New Roman",serif;
+color:red;
+font-weight:bold;
+}
+-->
+</style>
+</head>
+
+
+<body>
+
+<div class="wrapper">
+<header class="header">
+    <meta name="description" content="Learn web design fundamentals in this tutorial.">Header</header>
+  
+  <ul class="navigation">
+   <li><a href="../../../../index.html" class="active"title="Home">Home</a></li>
+  <li><a href="../../../../Articles-This-Week.html" class="active"title="Articles This Week">&#9729;</a></li>
+  <li><a href="../../../../Articles-By-Year.html" title= "Articles By Year">Articles By Year</a></li>
+  <li><a href="../../../../About.html" title="About">About</a></li>
+</ul>
+
+<div class = "backgroundBlack"> <p class="h2Silver"><span class="h2Gold"><span class="h2Gold">~Articles This Week~</span></span></p></div>
+
+<article class="main">
+  
+  
+  
+  <!--Main Article -->
+  
+  <p class="h2Black" >~22 Duplicating and Modifying Vertex Groups~</p>
+  
+  
+  <p class="author">By StarsInDust</p> 
+  
+   <p class="articleDate" style="text-align:right" >2/8/2027</p>
+   
+<p>&nbsp;</p>
+<img src="Images/1.png" width="290" height="260">
+<p class="MsoNormal">Vertex groups in Blender allow you to organize vertices and  assign individual weights to them. These groups are commonly used in character  rigging, modifiers, and other mesh operations.</p>
+<p class="MsoNormal">Rather than creating a new vertex group and assigning all  its weights from scratch, you can duplicate an existing vertex group, and  modify the copy to suit your needs.</p>
+<p class="MsoNormal">This tutorial demonstrates how to duplicate, rename, modify,  and delete vertex groups while preserving the original vertex assignments when  needed.</p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><strong><span style="line-height:115%; font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">Duplicating a Vertex  Group</span></strong></p>
+<p class="MsoNormal">In this example, we will duplicate a vertex group named  hand.L. You can follow the same procedure using any existing vertex group in  your own mesh.</p>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="line-height:115%; font-size:12.0pt; ">Watch It!</span></span> -  Duplicating a vertex group copies its existing vertex assignments and weights,  including any incorrect assignments. Renaming the duplicated group does not  move its stored vertex assignments to the opposite side of the mesh. Inspect  the resulting weight painting to determine whether further corrections are  necessary.</p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal" style="margin-left:.25in;line-height:normal;"><strong><span style="font-family:'Calibri Light',sans-serif; font-size:12.0pt; color:#4172AD; ">Steps to Duplicate a Vertex Group</span></strong><span style="font-family:'Times New Roman',serif; font-size:12.0pt; "> </span></p>
+<ol start="1" type="1">
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Select your       mesh object.</span></li>
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Open Object       Data Properties (the green triangle icon).</span></li>
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Locate the       Vertex Groups panel.</span></li>
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Select the       vertex group you wish to duplicate (hand.L in this example).</span></li>
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Click the       little down-arrow menu (▼) beside the Vertex Groups controls.</span></li>
+</ol>
+<img src="Images/2.png" width="274" height="168">
+<p class="MsoNormal" style="line-height:normal;">&nbsp;</p>
+<ol start="6" type="1">
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Choose Duplicate Vertex Group.</span></li>
+</ol>
+<p class="MsoNormal" style="margin-left:.5in;line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<img src="Images/3.png" width="257" height="195">
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Blender should  create a copy, probably named something like:</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Courier New'; font-size:10.0pt; ">hand.L_copy</span></p>
+<img src="Images/4.png" width="289" height="148">
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height:normal;">Blender creates a  duplicate vertex group named hand.L_copy. The duplicated group contains the  same vertex assignments and weights as the original group.</p>
+<p class="MsoNormal" style="line-height:normal;">You now have an  independent copy that can be renamed and modified without directly changing the  original vertex group's stored assignments.</p>
+<p class="MsoNormal" style="line-height:normal;">&nbsp;</p>
+<p><strong><span class="h1_Blue" style="font-family:'Calibri Light',sans-serif; color:#4172AD; ">Renaming a Vertex Group</span></strong></p>
+<p>A duplicated vertex group can be renamed to reflect its intended purpose.</p>
+<ol>
+  <li>Double-click the name of the vertex group in the  Vertex Groups list (hand.L_copy in this example).</li>
+  <li>Enter the desired name (hand.R in this example).</li>
+  <li>Press Enter to confirm the name.</li>
+</ol>
+<img src="Images/5.png" width="458" height="347">
+<p>The Vertex Groups list now displays the renamed vertex group, hand.R.  Renaming a vertex group does not, by itself, relocate its stored vertex  assignments or weights.</p>
+<p><span class="BoldRedChar">Watch It! -</span>   If a vertex group is used for character rigging, its name must exactly  match the corresponding deform bone for that bone to influence its assigned  vertices through vertex group deformation. Check for spelling errors and  unwanted spaces.</p>
+<p>&nbsp;</p>
+<h1 class="h1_Blue">Removing Selected Vertices from a Vertex Group.</h1>
+<p class="MsoNormal">Sometimes a vertex group contains vertices that you no  longer want associated with that group. Rather than deleting the entire vertex  group, you can remove individual vertex assignments in Edit Mode.</p>
+<p class="MsoNormal">This operation does not delete the vertices from the mesh.  It removes their membership and associated weights from the active vertex  group.</p>
+<p class="MsoNormal"><strong>Steps to Remove Selected Vertices</strong></p>
+<ol style="margin-top:0in;" start="1" type="1">
+  <li class="MsoNormal">Select       your mesh object.</li>
+  <li class="MsoNormal">Switch       to Edit Mode.</li>
+  <li class="MsoNormal">Enable       Vertex Select Mode.</li>
+  <li class="MsoNormal">Open       Object Data Properties (the green triangle icon).</li>
+  <li class="MsoNormal">Locate       the Vertex Groups panel.</li>
+  <li class="MsoNormal">Select       the vertex group you wish to modify.</li>
+  <li class="MsoNormal">Deselect       all vertices by pressing Alt + A.</li>
+  <li class="MsoNormal">Select       only the vertices you wish to remove from the active vertex group.</li>
+  <li class="MsoNormal">Verify       that the correct vertex group is still active.</li>
+  <li class="MsoNormal">Click       the Remove button beneath the Vertex Groups list.</li>
+</ol>
+<p class="MsoNormal">&nbsp;</p>
+<img src="Images/6.png" width="212" height="91">
+<p>&nbsp;</p>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="font-size:12.0pt; ">Watch It!</span></span> – Use the  Remove button beneath the Vertex Groups list, not the minus button beside the  list. The Remove button removes selected vertices from the active group, while  the minus button deletes the entire vertex group.</p>
+<p class="MsoNormal">If you want to preserve the existing weights in other vertex  groups, disable Auto Normalize before modifying vertex assignments. Automatic  normalization may adjust other weights.</p>
+<p class="MsoNormal">The selected vertices are no longer members of the active  vertex group. The vertices themselves remain part of the mesh, and their  assignments to other vertex groups are not directly removed by this operation.</p>
+<p>&nbsp;</p>
+<h1 class="h1_Blue">Deleting a Vertex Group</h1>
+<p class="MsoNormal">When a vertex group is no longer needed, you can delete the  entire group rather than removing its vertex assignments individually.</p>
+<p class="MsoNormal">Deleting a vertex group removes the group and all its  associated weight assignments. It does not delete the vertices from the mesh.</p>
+<p class="MsoNormal"><strong>Steps to Delete a Vertex Group</strong></p>
+<ol style="margin-top:0in;" start="1" type="1">
+  <li class="MsoNormal">Select       your mesh object.</li>
+  <li class="MsoNormal">Open       Object Data Properties (the green triangle icon).</li>
+  <li class="MsoNormal">Locate       the Vertex Groups panel.</li>
+  <li class="MsoNormal">Select       the vertex group you wish to delete.</li>
+</ol>
+<img src="Images/7.png" width="248" height="199">
+<p>&nbsp;</p>
+<ol>
+  <li>Click the minus (−) button beside the Vertex  Groups list.</li>
+</ol>
+<img src="Images/8.png" width="229" height="144">
+<p class="MsoNormal"><span class="BoldRedChar"><span style="font-size:12.0pt; ">Watch It!</span></span><span style="line-height:115%; font-family:'Times New Roman',serif; font-size:12.0pt; "> – </span>Before deleting a vertex group, verify that you have selected the  correct group. Deleting a vertex group removes all its associated weight  assignments and may affect character rigging, modifiers, or other operations  that depend on that group.</p>
+<p class="MsoNormal">&nbsp;</p>
+<h1 class="h1_Blue">Verify Your Changes</h1>
+<p class="MsoNormal">After modifying a vertex group, inspect the remaining vertex  assignments in Edit Mode or the weight distribution in Weight Paint Mode. If  the vertex group is used by an armature or modifier, verify that the affected  object still behaves as intended.</p>
+<p>&nbsp;</p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">&nbsp;</p>
+
+
+
+
+
+</article>
+
+  
+<footer class="footer"> ~ by StarsInDust ~  &#169 2023 –
+<script type="text/javascript" src="../../../../JavaScript/FooterYearlyDate.js">
+</script></footer>
+
+
+  <script type="text/javascript" src="../../../../JavaScript/responsiveImage.js">
+</script>   
+       
+</body>
+</html>
