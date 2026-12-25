@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Enlightenment</title>
+    
+  <meta name="title" content=" 23 Understanding Weight Painting on Mirrored Objects">
+
+<meta name="author" content="StarsInDust ">
+<meta name="Designer" content="StarsInDust ">
+
+<meta name="keywords" content="Understanding Weight Painting on Mirrored Objects, Blender, 3D Modeling, Animation, Graphic Art "/>
+
+
+<meta name="description" content="This article explains how to Understand Weight Painting on Mirrored Objects in Blender/>
+
+<meta name="category" content="Understanding Weight Painting on Mirrored Objects, Blender, 3D Modeling, Animation, Graphic Art">
+
+<meta name="rating" content="General">
+
+
+<meta name="robots" content="index,follow" />
+
+<meta name="revised" content="Thursday, December 24, 2026" />
+
+<meta name="url" content="https://starsindust.github.io/Enlightenment/Articles/2027/4_Blender_Tips_and_Tricks-Continued/23_Understanding_Weight_Painting_on_Mirrored%20_Objects/23_Understanding_Weight_Painting_on_Mirrored_Objects.html">
+ 
+ 
+ 
+    
+    
+    <link rel="shortcut icon" href="../../../../Images/favicon.ico" type="image/x-icon">
+
+
+    
+
+<link href="../../../../CSS/myStyles.css" rel="stylesheet" type="text/css">
+<link href="../../../../CSS/DarkOnLight.css" rel="stylesheet" type="text/css">
+
+
+<style type="text/css">
+  /* Add custom styles here if needed */
+</style>
+
+
+<style type="text/css">
+<!--
+span.BoldRedChar {
+font-family:"Times New Roman",serif;
+color:red;
+font-weight:bold;
+}
+span.MsoIntenseReference {
+font-variant:small-caps;
+color:#4472C4;
+letter-spacing:.25pt;
+font-weight:bold;
+}
+p.MsoNoSpacing {
+margin:0in;
+font-size:11.0pt;
+font-family:"Calibri",sans-serif;
+color:black;
+}
+-->
+</style>
+</head>
+
+
+<body>
+
+<div class="wrapper">
+<header class="header">
+    <meta name="description" content="Learn web design fundamentals in this tutorial.">Header</header>
+  
+  <ul class="navigation">
+   <li><a href="../../../../index.html" class="active"title="Home">Home</a></li>
+  <li><a href="../../../../Articles-This-Week.html" class="active"title="Articles This Week">&#9729;</a></li>
+  <li><a href="../../../../Articles-By-Year.html" title= "Articles By Year">Articles By Year</a></li>
+  <li><a href="../../../../About.html" title="About">About</a></li>
+</ul>
+
+<div class = "backgroundBlack"> <p class="h2Silver"><span class="h2Gold"><span class="h2Gold">~Articles This Week~</span></span></p></div>
+
+<article class="main">
+  
+  
+  
+  <!--Main Article -->
+  
+  <p class="h2Black" >~23 Understanding Weight Painting on Mirrored Objects~</p>
+  
+  
+  <p class="author">By StarsInDust</p> 
+  
+   <p class="articleDate" style="text-align:right" >2/15/2027</p>
+   
+<p>&nbsp;</p>
+<img src="Images/1.png" width="290" height="261">
+<p class="MsoNormal">Have you ever tried to weight paint the mirrored side of an  object in Blender, only to discover that you cannot independently access its  vertices?</p>
+<p class="MsoNormal">When a Mirror Modifier remains unapplied, Blender generates  the opposite side of the mesh. Although both sides are visible, only the  original geometry contains independently editable vertices.</p>
+<p class="MsoNormal">Fortunately, Blender can handle the corresponding vertex  weight assignments on the mirrored side for you.</p>
+<p class="MsoNormal">The secret lies in correctly named vertex groups, the  settings within the Mirror Modifier, and the order of your modifiers.</p>
+<h1>Naming the Bone Correctly</h1>
+<h3><span style="line-height:115%; font-family:'Calibri',sans-serif; color:windowtext; font-weight:normal; ">In our  example, we name the original bone Arm.L.</span></h3>
+<h3>Hit F2 to rename the Bone</h3>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="line-height:115%; font-size:12.0pt; ">Watch it-</span></span>When naming,  make sure no misspelling, and no spacing, not even at the end of the name. That  is a capital letter L, preceded by a period. We are deliberately establishing  Blender's recognized left/right naming convention from the very beginning.</p>
+<p class="MsoNormal">&nbsp;</p>
+<img src="Images/2.png" width="561" height="251">
+<h2>Create the Opposite Bone</h2>
+<p class="MsoNormal"><span class="MsoIntenseReference">Note</span>-<strong>Arm.L</strong> is  just the name we have chosen for this example. Make sure your bone is name appropriately. </p>
+<p class="MsoNormal">Once you have renamed the original bone <strong>Arm.L</strong>, we can  let Blender create its counterpart.</p>
+<ol style="margin-top:0in;" start="1" type="1">
+  <li class="MsoNormal" style="margin-bottom:0in;">Remain in <strong>Armature Edit Mode</strong>.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Select the entire bone by clicking its body.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Choose <strong>Armature → Symmetrize</strong> from the viewport       menu.</li>
+</ol>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">Blender should create a second bone extending in the  opposite direction.</p>
+<p class="MsoNormal">&nbsp;</p>
+<img src="Images/3.png" width="651" height="367">
+<p class="MsoNormal">And as long as you followed all of the naming conventions,  Blender will name the right side for you. </p>
+<img src="Images/4.png" width="642" height="232">
+<p class="MsoNormal">Make sure the corresponding vertex groups have exactly the  same names as their respective bones. Correctly naming the bones alone is not  sufficient.</p>
+<p class="MsoNormal">For more  information  Look at these two articles.</p>
+<p class="MsoNormal"><a href="https://starsindust.github.io/Enlightenment/Articles/2027/4_Blender_Tips_and_Tricks-Continued/21_Using_Python_to_Detect_Naming_Errors/21_Using_Python_to_Detect_Naming_Errors.html" target="_blank">21  Using Python to Detect hidden Naming Errors</a></p>
+<p class="MsoNormal"><a href="https://starsindust.github.io/Enlightenment/Articles/2027/4_Blender_Tips_and_Tricks-Continued/22_Duplicating_and_Modifying_Vertex_Groups/22_Duplicating_and_Modifying_Vertex_Groups.html" target="_blank">22  Duplicating and Modifying Vertex Groups</a></p>
+<h1>Check your Mirror Modifier</h1>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">Make sure your <strong>Mirror Modifier</strong> is listed before the <strong>Armature</strong> in the Modifier Section</p>
+<img src="Images/5.png" width="296" height="146">
+<p class="MsoNormal">&nbsp;</p>
+<h4>Check:</h4>
+<p class="MsoNoSpacing">clipping</p>
+<p class="MsoNoSpacing">Merge</p>
+<p class="MsoNoSpacing">Vertex Groups</p>
+<p class="MsoNoSpacing">&nbsp;</p>
+<p class="MsoNoSpacing">&nbsp;</p>
+<img src="Images/6.png" width="647" height="156">
+<p class="MsoNoSpacing">&nbsp;</p>
+<p class="MsoNoSpacing"><em><span style="font-family:'Calibri',sans-serif; ">Note:</span></em> The Vertex  Groups option is responsible for mirroring the weight assignments. Clipping and  Merge control the geometry at the mirror seam.</p>
+<img src="Images/7.png" width="299" height="407">
+<p class="MsoNoSpacing">&nbsp;</p>
+<p class="MsoNoSpacing">&nbsp;</p>
+<h1>Let Blender handle the Mirrored Side</h1>
+<p class="MsoNoSpacing">For this demonstration, the mesh was parented to the  armature using <strong>With Empty Groups</strong>.</p>
+<p class="MsoNoSpacing">&nbsp;</p>
+<ol>
+  <li>Select  the mesh and enter Edit Mode.</li>
+  <li>Select  all the original mesh vertices.</li>
+  <li>Open  the Vertex Groups panel.</li>
+  <li>Select  the Arm.L vertex group.</li>
+  <li>Set  the Weight to 1.000 and click Assign.</li>
+</ol>
+<p class="MsoNoSpacing">&nbsp;</p>
+<p class="MsoNoSpacing">Leave the Arm.R vertex group empty. We want Blender to  handle the corresponding weight assignments on the mirrored side.</p>
+<p class="MsoNoSpacing">&nbsp;</p>
+<p class="MsoNoSpacing"><span class="BoldRedChar"><span style="font-size:12.0pt; ">Watch It!</span></span> — A weight of 1.000 is being  used for this demonstration. Your actual character may require different  weights and gradual weight transitions.</p>
+<p class="MsoNoSpacing">&nbsp;</p>
+<p class="MsoNormal">&nbsp;</p>
+<img src="Images/8.png" width="565" height="278">
+<h1>POSE MODE</h1>
+<p class="MsoNormal">Select the armature and enter <strong>Pose Mode</strong>. Select only  the Arm.R bone and rotate it to test whether the mirrored geometry follows the  bone.</p>
+<p class="MsoNormal">The mirrored side follows its own bone even though we never  manually assigned any weights to Arm.R. The original side remains horizontal,  apart from the deformation around the shared center seam.</p>
+<img src="Images/9.png" width="379" height="239">
+<p class="MsoNormal">When using an unapplied Mirror Modifier, you do not need to  independently assign weights to the generated side of the mesh.</p>
+<p class="MsoNormal">With correctly named corresponding vertex groups, the Vertex  Groups option enabled, and the proper modifier order, Blender can mirror the  weight assignments for you.</p>
+<p class="MsoNormal">If your mirrored geometry is not responding correctly to its  bones, investigate these settings before attempting to correct the weight  painting.</p>
+
+</article>
+
+<p class="MsoNormal"><footer class="footer">~ by StarsInDust ~  &#169 2023 –
+<script type="text/javascript" src="../../../../JavaScript/FooterYearlyDate.js">
+</script></footer>
+
+
+  <script type="text/javascript" src="../../../../JavaScript/responsiveImage.js">
+</script>   
+       
+</body>
+</html>
