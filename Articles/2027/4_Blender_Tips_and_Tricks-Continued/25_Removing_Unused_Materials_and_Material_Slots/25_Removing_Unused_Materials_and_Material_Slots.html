@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Enlightenment</title>
+    
+   <meta name="title" content="25 Removing Unused Materials and Material Slots">
+
+<meta name="author" content="StarsInDust ">
+<meta name="Designer" content="StarsInDust ">
+
+<meta name="keywords" content="Remove Unused Materials and Material Slots, Blender, 3D Modeling, Animation, Graphic Art "/>
+
+
+<meta name="description" content="This article explains how to remove Unused Materials and Material Slots in Blender/>
+
+<meta name="category" content="Removing Unused Materials and Material Slots, Blender, 3D Modeling, Animation, Graphic Art">
+
+<meta name="rating" content="General">
+
+
+<meta name="robots" content="index,follow" />
+
+<meta name="revised" content="Saturday, December 26, 2026" />
+
+<meta name="url" content="https://starsindust.github.io/Enlightenment/Articles/2027/4_Blender_Tips_and_Tricks-Continued/25_Removing_Unused_Materials_and_Material_Slots/25_Removing_Unused_Materials_and_Material_Slots.html">
+
+
+
+ 
+ 
+    
+    
+    <link rel="shortcut icon" href="../../../../Images/favicon.ico" type="image/x-icon">
+
+
+    
+
+<link href="../../../../CSS/myStyles.css" rel="stylesheet" type="text/css">
+<link href="../../../../CSS/DarkOnLight.css" rel="stylesheet" type="text/css">
+
+
+<style type="text/css">
+  /* Add custom styles here if needed */
+</style>
+
+
+<style type="text/css">
+<!--
+p.MsoNoSpacing {
+margin:0in;
+font-size:11.0pt;
+font-family:"Calibri",sans-serif;
+color:black;
+}
+span.BoldRedChar {
+font-family:"Times New Roman",serif;
+color:red;
+font-weight:bold;
+}
+span.MsoIntenseEmphasis {
+color:#4472C4;
+font-style:italic;
+}
+-->
+</style>
+</head>
+
+
+<body>
+
+<div class="wrapper">
+<header class="header">
+    <meta name="description" content="Learn web design fundamentals in this tutorial.">Header</header>
+  
+  <ul class="navigation">
+   <li><a href="../../../../index.html" class="active"title="Home">Home</a></li>
+  <li><a href="../../../../Articles-This-Week.html" class="active"title="Articles This Week">&#9729;</a></li>
+  <li><a href="../../../../Articles-By-Year.html" title= "Articles By Year">Articles By Year</a></li>
+  <li><a href="../../../../About.html" title="About">About</a></li>
+</ul>
+
+<div class = "backgroundBlack"> <p class="h2Silver"><span class="h2Gold"><span class="h2Gold">~Articles This Week~</span></span></p></div>
+
+<article class="main">
+  
+  
+  
+  <!--Main Article -->
+  
+  <p class="h2Black" >~25 Removing Unused Materials and Material Slots~</p>
+  
+  
+  <p class="author">By StarsInDust</p> 
+  
+   <p class="articleDate" style="text-align:right" >3/1/2027</p>
+   
+<p>&nbsp;</p>
+<img src="Images/1.png" width="287" height="260">
+<p class="MsoNormal">Blender treats unused materials and material slots as very  different things.</p>
+<img src="Images/2.png" width="465" height="254">
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">The material slot references a material. The material itself  is a separately stored data-block. Gold has no slot referencing it in this  example. Also, removing a material slot does not necessarily remove the  material from the Blender file.</p>
+<h1>Removing unused material slots and All Materials</h1>
+<p class="MsoNormal">Blender provides a very easy way to do this. </p>
+<p class="MsoNormal">Object mode- Object Menu</p>
+
+<p class="MsoNormal">Clean up- </p>
+<p class="MsoNoSpacing">Remove Unused Material Slots</p>
+<p class="MsoNoSpacing">Remove All Materials</p>
+<p class="MsoNoSpacing">&nbsp;</p>
+<img src="Images/4.png" width="538" height="272">
+<p class="MsoNormal"><strong>Remove Unused Material Slots</strong> — Removes material slots  that are not assigned to the object's geometry.</p>
+<p class="MsoNormal"><strong>Remove All Materials</strong> — Removes all material slots  from the selected objects, including those currently in use.</p>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="line-height:115%; font-size:12.0pt; ">Watch it!</span></span> Do not  confuse these two commands. Removing all materials may drastically change the  appearance of your object. Your little critters on the screen could still be  wearing those materials, and in some cases, it may look as though they have  lost their clothes (ah... well, at least their assigned materials).</p>
+<p class="MsoNormal">&nbsp;</p>
+<h1>Prepare Materials for Removal</h1>
+<p class="MsoNormal">Open the material drop-down list and locate the materials  you wish to remove.</p>
+<p class="MsoNormal">A material displaying a 0 beside its name has no current  users. If a material still has users, determine where it is being used before  attempting to remove it.</p>
+<p class="MsoNormal">You may need to remove an unnecessary material slot or  replace an incorrectly assigned material with the correct one.</p>
+<img src="Images/5.png" width="275" height="260">
+<h1>Saving and Reopening</h1>
+<p class="MsoNormal">Now save your project, close it, and then reopen it.</p>
+<p class="MsoNormal">Any unused materials that have no users and are not  protected by a Fake User should no longer appear in the material drop-down  list.</p>
+<p class="MsoNormal"><span class="MsoIntenseEmphasis">Note:</span> A Fake User is a  flag that tells Blender to preserve a data-block (such as a material, texture,  brush, action, or node group), even when nothing else in your file is using it.</p>
+<p class="MsoNormal">As you can see in the image below, upon saving and reopening  my project, my unused materials are gone.</p>
+<img src="Images/6.png" width="249" height="202">
+<h2>Remember the Difference</h2>
+<ul style="margin-top:0in;" type="disc">
+  <li class="MsoNormal" style="margin-bottom:0in;"><strong>Material Slot:</strong> Where the material is assigned.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;"><strong>Material Data-block:</strong> The actual material.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;"><strong>Fake User:</strong> Protects the material from being       discarded when nothing else is using it.</li>
+</ul>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<p class="MsoNormal"><strong><span style="line-height:115%; font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">Finding Objects That Use a Material</span></strong></p>
+<p class="MsoNormal">If a material still has users, Blender will not  automatically discard it when you save and reopen your project.</p>
+<p class="MsoNormal">However, finding the objects that are using a particular  material can be difficult, especially in a large Blender project.</p>
+<p class="MsoNormal">Fortunately, we can use Python to identify these objects.  Once we know which objects are referencing the material, we can determine  whether it is still needed.</p>
+<p class="MsoNormal"><strong>Open the Scripting workspace.</strong></p>
+<img src="Images/7.png" width="461" height="135">
+<p class="MsoNormal">Step 1 — Identify the Material</p>
+<p class="MsoNormal">Enter the following instruction into the Python Console to  display a list of all the materials in your current Blender file.</p>
+<p class="code">[m.name for m in bpy.data.materials]</p>
+<p class="code">&nbsp;</p>
+<p class="MsoNormal"><strong><span style="font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">Hit Enter</span></strong></p>
+<p class="code">&nbsp;</p>
+<p class="MsoNormal">You will not have the same items that I have here, but you  should see something like this. </p>
+<img src="Images/8.png" width="419" height="170">
+<p class="code">&nbsp;</p>
+<p class="MsoNormal">Step 2 — Locate</p>
+<p class="MsoNormal"><strong>Find the material we are investigating.</strong></p>
+<p class="MsoNormal">Add this next line of Python in the Python Console. </p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="code">mat = bpy.data.materials.get(&quot;MAT_Control_Text&quot;)</p>
+<p class="MsoNormal"><strong><span style="font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">Hit Enter</span></strong></p>
+<p class="code">&nbsp;</p>
+<p class="code">&nbsp;</p>
+<img src="Images/9.png" width="325" height="67">
+<p class="code">&nbsp;</p>
+<p class="MsoNormal">Watch it!</span></span><em> Replace MAT_Control_Text with the exact name of the material you wish to  investigate. If the material name cannot be found, Python will return None</em></p>
+<p class="MsoNormal"><em>Also, do not be  alarmed if nothing is displayed in the Python Console. This instruction stores  the material reference in the variable mat.</em></p>
+<p class="MsoNormal"><em>&nbsp;</em></p>
+<p class="MsoNormal"><strong><span style="font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">&nbsp;</span></strong></p>
+<p class="MsoNormal">Step 3 — Count</p>
+<p class="MsoNormal"><strong>Determine how  many data-block users it has.</strong></p>
+<p class="MsoNormal">Then add this next  line into the panel</p>
+<p class="code">mat.users</p>
+<p class="MsoNormal"><strong><span style="font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">Hit Enter</span></strong></p>
+<p class="code">&nbsp;</p>
+<p class="code">&nbsp;</p>
+<img src="Images/10.png" width="341" height="159">
+<p class="code">&nbsp;</p>
+<p class="MsoNormal"><span class="MsoIntenseEmphasis">Note:</span><em> This number  represents the material's data-block user count, which is not necessarily the  number of objects referencing the material.</em></p>
+<p class="MsoNormal">.</p>
+<p class="MsoNormal">Step 4 — Investigate</p>
+<p class="MsoNormal"><strong><span style="font-family:'Calibri',sans-serif; ">Find the objects referencing  that material.</span></strong><br>
+  Search through their material slots.</p>
+<p class="code"><span style="font-family:'Calibri',sans-serif; font-size:11.0pt; ">Enter the following Python  instruction to identify the objects referencing your chosen material. </span></p>
+<p class="code"><span style="font-family:'Calibri',sans-serif; font-size:11.0pt; ">&nbsp;</span></p>
+<p class="code">[obj.name for obj in bpy.data.objects if mat is not None and  any(slot.material == mat for slot in obj.material_slots)]</p>
+<p class="code">&nbsp;</p>
+<p class="MsoNormal"><strong><span style="font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">Hit Enter</span></strong></p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">Your results will depend on the material you selected. In my  example, Python identified the following object.</p>
+<img src="Images/11.png" width="422" height="106">
+<p class="MsoNormal"><strong><span style="font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">Step 5 — Determine Which Material Slots to Remove</span></strong></p>
+<p class="MsoNormal">Open the Material Panel</p>
+<img src="Images/12.png" width="123" height="138">
+<p class="MsoNormal">Using the object names returned by Python, locate each  object in Blender's Outliner and select it.</p>
+<p class="MsoNormal">Open Material Properties and locate the material you have  been investigating.</p>
+<p class="MsoNormal">Determine whether the material is still needed. If it is no  longer needed on that object, select its material slot and click the minus (−)  button to remove the slot.</p>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="font-size:12.0pt; ">Watch it!</span></span> If the  material slot is assigned to geometry, removing it may affect the object's  appearance. You may need to replace the material instead of removing its slot.</p>
+<img src="Images/13.png" width="380" height="192">
+<p class="MsoNormal">&nbsp;</p>
+<h1>Save and Reopen Your Project</h1>
+
+<p class="MsoNormal">Yes, we will be doing this step again.</p>
+
+<p class="MsoNormal">Once you have successfully removed your unwanted material  assignments, save your project, close it, and then reopen it.</p>
+
+<p class="MsoNormal">Any materials that no longer have users and are not  protected by a Fake User should now be gone from your material drop-down list.</p>
+<p class="MsoNormal">&nbsp;</p>
+
+
+
+
+
+</article>
+
+  
+<footer class="footer"> ~ by StarsInDust ~  &#169 2023 –
+<script type="text/javascript" src="../../../../JavaScript/FooterYearlyDate.js">
+</script></footer>
+
+
+  <script type="text/javascript" src="../../../../JavaScript/responsiveImage.js">
+</script>   
+       
+</body>
+</html>
