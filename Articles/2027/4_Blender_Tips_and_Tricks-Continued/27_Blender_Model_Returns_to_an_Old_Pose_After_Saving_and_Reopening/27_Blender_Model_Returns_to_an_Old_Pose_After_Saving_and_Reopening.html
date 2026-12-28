@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Enlightenment</title>
+    
+ <meta name="title" content="27 Blender Model Returns to an Old Pose After Saving and Reopening">
+
+<meta name="author" content="StarsInDust ">
+<meta name="Designer" content="StarsInDust ">
+
+<meta name="keywords" content="Blender Model Returns to an Old Pose After Saving and Reopening, Blender, 3D Modeling, Animation, Graphic Art "/>
+
+
+<meta name="description" content="This article explains how to fix an issue with a Blender Model that returns to an Old Pose After Saving and Reopening/>
+
+<meta name="category" content="Blender Model Returns to an Old Pose After Saving and Reopening, Blender, 3D Modeling, Animation, Graphic Art">
+
+<meta name="rating" content="General">
+
+
+<meta name="robots" content="index, follow" />
+
+<meta name="revised" content="Monday, December 28, 2026" />
+
+<meta name="url" content="https://starsindust.github.io/Enlightenment/Articles/2027/4_Blender_Tips_and_Tricks-Continued/27_Blender_Model_Returns_to_an_Old_Pose_After_Saving_and_Reopening/27_Blender_Model_Returns_to_an_Old_Pose_After_Saving_and_Reopening.html">
+  
+ 
+ 
+    
+    
+    <link rel="shortcut icon" href="../../../../Images/favicon.ico" type="image/x-icon">
+
+
+    
+
+<link href="../../../../CSS/myStyles.css" rel="stylesheet" type="text/css">
+<link href="../../../../CSS/DarkOnLight.css" rel="stylesheet" type="text/css">
+
+
+<style type="text/css">
+  /* Add custom styles here if needed */
+</style>
+
+
+<style type="text/css">
+<!--
+span.MsoIntenseEmphasis {
+color:#4472C4;
+font-style:italic;
+}
+span.BoldRedChar {
+font-family:"Times New Roman",serif;
+color:red;
+font-weight:bold;
+}
+-->
+</style>
+</head>
+
+
+<body>
+
+<div class="wrapper">
+<header class="header">
+    <meta name="description" content="Learn web design fundamentals in this tutorial.">Header</header>
+  
+  <ul class="navigation">
+   <li><a href="../../../../index.html" class="active"title="Home">Home</a></li>
+  <li><a href="../../../../Articles-This-Week.html" class="active"title="Articles This Week">&#9729;</a></li>
+  <li><a href="../../../../Articles-By-Year.html" title= "Articles By Year">Articles By Year</a></li>
+  <li><a href="../../../../About.html" title="About">About</a></li>
+</ul>
+
+<div class = "backgroundBlack"> <p class="h2Silver"><span class="h2Gold"><span class="h2Gold">~Articles This Week~</span></span></p></div>
+
+<article class="main">
+  
+  
+  
+  <!--Main Article -->
+  
+  <p class="h2Black" >27 Blender Model Returns to an Old Pose After Saving and Reopening </p>
+  
+  
+  <p class="author">By StarsInDust</p> 
+  
+   <p class="articleDate" style="text-align:right" >3/15/2027</p>
+   
+<p>&nbsp;</p>
+<img src="Images/1.png" width="290" height="262">
+<h1 class="h1_Blue">The Problem</h1>
+<p class="MsoNormal">You have been working with a model in Pose Mode and have  manually repositioned its bones. You are satisfied with the new pose, return to  Object Mode, and save your Blender file.</p>
+<p class="MsoNormal">However, the next time you open the file, you discover that  your model has returned to a previously used pose instead of retaining the pose  you had saved.</p>
+<h1 class="h1_Blue">Why This Can Happen</h1>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">If you have previously created or used an Action with your model, that  Action may still be linked to the armature.</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">An Action contains animation data that can control the position,  rotation, and scale of your bones. Even though you have manually repositioned  the bones, Blender may still be receiving instructions from the linked Action.</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Simply returning to Object Mode does not remove these animation  instructions.</span> <span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">This problem can occur even when you are not intentionally creating an  animation. A single pose stored as an Action can still influence the armature.</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height:normal;"><em><span style="color:#4472C4; ">Before  closing Blender — the manually adjusted pose.</span></em></p>
+<img src="Images/2.png" width="359" height="311">
+<p class="MsoNormal"><span class="MsoIntenseEmphasis">&nbsp;</span></p>
+<p class="MsoNormal" style="margin-left:.25in;"><em><span style="color:#4472C4; ">After reopening Blender — the pose stored in the linked  Action.</span></em></p>
+<p class="MsoNormal" style="margin-left:.25in;"><em><span style="color:#4472C4; ">&nbsp;</span></em></p>
+<p class="MsoNormal">&nbsp;</p>
+<img src="Images/3.png" width="435" height="310">
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<h1 class="h1_Blue">A Visual Clue</h1>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">When an Action is linked to your armature, pay attention to the  background colors of the transformation fields in the Transform panel.</span></p>
+<ul type="disc">
+  <li class="MsoNormal" style="line-height:normal;"><strong><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Yellow:</span></strong><span style="font-family:'Times New Roman',serif; font-size:12.0pt; "> The property       has a keyframe at the current frame and matches its stored value.</span></li>
+  <li class="MsoNormal" style="line-height:normal;"><strong><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Orange:</span></strong><span style="font-family:'Times New Roman',serif; font-size:12.0pt; "> The animated       property has been changed from its evaluated value without updating the       keyframe.</span></li>
+</ul>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">In the example below, the Z Rotation was manually changed from −44.918°  to 45°, without inserting a new keyframe. The orange background indicates that  the current rotation differs from the stored animation value.</span></p>
+<img src="Images/4.png" width="643" height="309">
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<img src="Images/5.png" width="388" height="320">
+<h2 class="h1_Blue">Checking for a Linked Action</h2>
+<ol style="margin-top:0in;" start="1" type="1">
+  <li class="MsoNormal" style="margin-bottom:0in;">Make sure your model's armature is selected.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Open the Dope Sheet editor.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Change the Dope Sheet's mode to <strong>Action Editor</strong>.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Locate the Action name in the header of the Action       Editor.</li>
+</ol>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<p class="MsoNormal">If an Action name appears in this field, an Action is  currently assigned to your armature.</p>
+<h2 class="h1_Blue">Unlinking the Action</h2>
+
+<ol style="margin-top:0in;" start="1" type="1">
+  <li class="MsoNormal" style="margin-bottom:0in;">If you intend to reuse the saved Action, make sure       Fake User (shield icon) is enabled. If it is not, click the shield icon to       enable it.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;"> Click the X       next to the Action name to unlink the Action from the armature.</li>
+</ol>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<img src="Images/6.png" width="397" height="181">
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:.25in;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<ol style="margin-top:0in;" start="3" type="1">
+  <li class="MsoNormal" style="margin-bottom:0in;">Return to Pose Mode.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Reposition your model as desired.</li>
+</ol>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom:0in;">Notice that the Action name has  disappeared from the Action Editor, and the transformation fields have returned  to their normal gray color.</p>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<img src="Images/7.png" width="644" height="531">
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<ol style="margin-top:0in;" start="5" type="1">
+  <li class="MsoNormal" style="margin-bottom:0in;">Return to Object Mode.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Save your Blender file.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Close and reopen the file to verify that your model       retains the desired pose.</li>
+</ol>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom:0in;"><em><span style="color:#4472C4; ">After unlinking the Action, saving, and reopening  Blender, the manually adjusted pose was preserved.</span></em></p>
+<p class="MsoNormal" style="margin-bottom:0in;"><em><span style="color:#4472C4; ">&nbsp;</span></em></p>
+<img src="Images/8.png" width="419" height="455">
+<p class="MsoNormal" style="margin-bottom:0in;"><em><span style="color:#4472C4; ">&nbsp;</span></em></p>
+<h1 class="h1_Blue">Confirming That Your Saved Action Was Preserved</h1>
+<p class="MsoNormal">If you enabled Fake User before unlinking the Action, your  previously saved pose should still be available for future use.</p>
+<p class="MsoNormal">Click the Action selection dropdown in the Action Editor to  locate your saved Action.</p>
+<p class="MsoNormal">The <strong>F</strong> preceding the Action name indicates that Fake  User is enabled.</p>
+<p class="MsoNormal">In our test, Test-Pose-A remained available even after  unlinking the Action, saving, closing, and reopening Blender.</p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal" style="margin-bottom:0in;"><em><span style="color:#4472C4; ">&nbsp;</span></em></p>
+<p class="MsoNormal" style="margin-bottom:0in;"><em><span style="color:#4472C4; ">&nbsp;</span></em></p>
+<p class="MsoNormal">The preserved Action is still available in the Action  selection dropdown.</p>
+<img src="Images/9.png" width="331" height="90">
+<h1 class="h1_Blue">What if the Problem Persists?</h1>
+<p class="MsoNormal">If your model continues to return to an unwanted pose, check  the Nonlinear Animation (NLA) Editor for animation tracks that may still be  influencing the armature.</p>
+<p class="MsoNormal">Bone constraints and drivers can also influence a model's  pose independently of the Action Editor.</p>
+<p class="MsoNormal">Unlinking an Action removes one source of animation control,  but it does not necessarily remove every source of control over the armature.</p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">&nbsp;</p>
+
+
+
+
+
+</article>
+
+  
+<footer class="footer"> ~ by StarsInDust ~  &#169 2023 –
+<script type="text/javascript" src="../../../../JavaScript/FooterYearlyDate.js">
+</script></footer>
+
+
+  <script type="text/javascript" src="../../../../JavaScript/responsiveImage.js">
+</script>   
+       
+</body>
+</html>
