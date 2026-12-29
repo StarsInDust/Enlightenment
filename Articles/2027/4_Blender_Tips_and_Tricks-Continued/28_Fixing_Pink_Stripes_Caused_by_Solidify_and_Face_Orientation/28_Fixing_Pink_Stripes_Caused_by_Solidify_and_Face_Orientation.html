@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Enlightenment</title>
+    
+  <meta name="title" content=" 28 Fixing Pink Stripes Caused by Solidify and Face Orientation">
+
+<meta name="author" content="StarsInDust ">
+<meta name="Designer" content="StarsInDust ">
+
+<meta name="keywords" content="Fixing Pink Stripes Caused by Solidify and Face Orientation, Blender, 3D Modeling, Animation, Graphic Art "/>
+
+
+<meta name="description" content="This article explains how to Fix Pink Stripes Caused by Solidify Modifier, and Face Orientation in Blender/>
+
+<meta name="category" content="Fixing Pink Stripes Caused by Solidify and Face Orientation, Blender, 3D Modeling, Animation, Graphic Art">
+
+<meta name="rating" content="General">
+
+
+<meta name="robots" content="index,follow" />
+
+<meta name="revised" content="Tuesday, December 29, 2026" />
+
+<meta name="url" content="https://starsindust.github.io/Enlightenment/Articles/2027/4_Blender_Tips_and_Tricks-Continued/28_Fixing_Pink_Stripes_Caused_by_Solidify_and_Face_Orientation/28_Fixing_Pink_Stripes_Caused_by_Solidify_and_Face_Orientation.html">
+ 
+ 
+ 
+    
+    
+    <link rel="shortcut icon" href="../../../../Images/favicon.ico" type="image/x-icon">
+
+
+    
+
+<link href="../../../../CSS/myStyles.css" rel="stylesheet" type="text/css">
+<link href="../../../../CSS/DarkOnLight.css" rel="stylesheet" type="text/css">
+
+
+<style type="text/css">
+  /* Add custom styles here if needed */
+</style>
+
+
+<style type="text/css">
+<!--
+span.BoldRedChar {
+font-family:"Times New Roman",serif;
+color:red;
+font-weight:bold;
+}
+-->
+</style>
+</head>
+
+
+<body>
+
+<div class="wrapper">
+<header class="header">
+    <meta name="description" content="Learn web design fundamentals in this tutorial.">Header</header>
+  
+  <ul class="navigation">
+   <li><a href="../../../../index.html" class="active"title="Home">Home</a></li>
+  <li><a href="../../../../Articles-This-Week.html" class="active"title="Articles This Week">&#9729;</a></li>
+  <li><a href="../../../../Articles-By-Year.html" title= "Articles By Year">Articles By Year</a></li>
+  <li><a href="../../../../About.html" title="About">About</a></li>
+</ul>
+
+<div class = "backgroundBlack"> <p class="h2Silver"><span class="h2Gold"><span class="h2Gold">~Articles This Week~</span></span></p></div>
+
+<article class="main">
+  
+  
+  
+  <!--Main Article -->
+  
+  <p class="h2Black" >28 Fixing Pink Stripes Caused by Solidify and Face Orientation</p>
+  
+  
+  <p class="author">By StarsInDust</p> 
+  
+   <p class="articleDate" style="text-align:right" >3/22/2027</p>
+   
+<p>&nbsp;</p>
+<img src="Images/1.png" width="286" height="259">
+<p class="MsoNormal">Are you seeing a strange pink tint on your object that is  making you see red because it does not belong there?</p>
+<img src="Images/2.png" width="316" height="293">
+<p class="MsoNormal">This problem can occur when the <strong>Face Orientation</strong> overlay is enabled and a Solidify modifier creates extremely thin walls on an  object.</p>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="line-height:115%; font-size:12.0pt; ">Watch it!</span></span> Pink or red  striped patterns appearing with Face Orientation enabled do not necessarily  indicate incorrectly oriented normals.</p>
+<p class="MsoNormal">Before flipping normals or modifying your geometry,  investigate your Solidify Thickness and viewport clipping settings.</p>
+<p class="MsoNormal">Increasing Clip Start too much can cause nearby geometry to  disappear from view. The appropriate setting will depend on the scale of your  project and how closely you need to work.</p>
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">When the inner and outer surfaces are very close together,  the viewport may have difficulty distinguishing between them. This can cause  the pink coloring associated with back-facing surfaces to appear through the  outer surface, creating a strange striped or pinkish effect.</p>
+<img src="Images/3.png" width="342" height="228">
+<p class="MsoNormal">&nbsp;</p>
+<h1><a name="_Hlk249440000" class="h1_Blue">Solidify Modifier</a></h1>
+<p class="MsoNormal">You may encounter  this issue yourself if you add a solidify modifier to your own project. </p>
+<p class="MsoNormal">Notice that the  pink is appearing in diagonal, striped patterns on our cube.</p>
+<p class="MsoNormal">In our test  project, we set the Solidify <strong>Thickness</strong> to <strong>0.0001 m</strong> to reproduce  this issue.</p>
+<img src="Images/4.png" width="643" height="277">
+<p class="MsoNormal"><span style="line-height:115%; font-family:'Times New Roman',serif; font-size:12.0pt; ">Decreasing the Thickness even further, to <strong>0.00001 m</strong>,  intensifies the problem, causing nearly the entire cube to appear pink.</span></p>
+<img src="Images/5.png" width="643" height="291">
+<p class="MsoNormal">We now have a very strong indication that we are dealing  with a <strong><span style="font-family:'Calibri',sans-serif; ">depth precision artifact resembling Z-fighting</span></strong>,  involving the closely spaced surfaces generated by Solidify and the Face  Orientation overlay.</p>
+<p class="MsoNormal">&nbsp;</p>
+<h2><strong><span class="h1_Blue" style="font-family:'Calibri Light',sans-serif; font-weight:normal; ">What we actually need to  reproduce the problem</span></strong></h2>
+<img src="Images/6.png" width="492" height="127">
+<p class="MsoNormal">A glass material, transparency, and Geometry Nodes are not  required to reproduce this problem. The thickness at which the artifact becomes  visible may vary depending on the scale of the project, viewing distance, and  viewport clipping settings.</p>
+<h1 class="h1_Blue">How we can fix this issue</h1>
+<h2><span style="line-height:115%; font-family:'Calibri',sans-serif; font-size:11.0pt; color:windowtext; font-weight:normal; ">The  simplest fix is to turn off the Face Orientation overlay.</span></h2>
+<h2 class="h1_Blue">Solution 1 — Disable Face Orientation</h2>
+<p class="MsoNormal">Turn off Face Orientation</p>
+<p class="MsoNormal"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<img src="Images/7.png" width="627" height="162">
+<p class="MsoNormal"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">&nbsp;</span></p>
+<p class="MsoNormal"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">But how if you do not want to turn off the overlay, and  still want to use it. </span></p>
+<p class="MsoNormal"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Well, we do have another fix and this one includes  Clipping. </span></p>
+<h1 class="h1_Blue">How Viewing  Distance Affects the Problem</h1>
+<p class="MsoNormal">The severity of this artifact can change depending on how  close we are to the object in the 3D viewport.</p>
+<p class="MsoNormal">In our experiment, zooming out intensified the pink  discoloration, while zooming in caused it to disappear.</p>
+<p class="MsoNormal">Notice that we have not changed the geometry, material,  normals, or Solidify Thickness. We have only changed our viewing distance.</p>
+<p class="MsoNormal">&nbsp;</p>
+<img src="Images/8.png" width="612" height="326">
+<p class="MsoNormal">Notice that the pink discoloration has disappeared, even  though Face Orientation and the Solidify modifier are still enabled.</p>
+<img src="Images/9.png" width="589" height="431">
+<p class="MsoNormal"><strong><span style="line-height:115%; font-family:'Calibri Light',sans-serif; font-size:12.0pt; color:#4172AD; ">Solution 2 — Viewport Clipping  (Preferred)</span></strong></p>
+<p class="MsoNormal">Blender's Clip Start setting affects viewport depth  precision. Increasing this value can help the viewport distinguish between  closely spaced surfaces.</p>
+<p class="MsoNormal">With your mouse over the 3D viewport:</p>
+<ol style="margin-top:0in;" start="1" type="1">
+  <li class="MsoNormal" style="margin-bottom:0in;">Press N to open the sidebar.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Select the <strong>View</strong> tab.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Locate <strong>Clip Start</strong> and <strong>End</strong>.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Change Clip Start from 0.01 m to 0.1 m.</li>
+</ol>
+<p class="MsoNormal" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:.5in;">&nbsp;</p>
+<img src="Images/10.png" width="509" height="129">
+<img src="Images/11.png" width="566" height="465">
+<h1 class="h1_Blue">Testing the Solution in the Original Project</h1>
+<p class="MsoNormal">This problem was originally discovered while creating glass  bars for an audio visualizer.</p>
+<p class="MsoNormal">After successfully reproducing the issue on a default cube,  we returned to our original project and increased the viewport's Clip Start  value from 0.01 m to 0.1 m.</p>
+<p class="MsoNormal">The pink discoloration disappeared without requiring any  changes to the glass material, Solidify modifier, or Geometry Nodes.</p>
+<p class="MsoNormal">We also zoomed in considerably to verify that we could still  work closely with the glass bars without encountering the original artifact.</p>
+<img src="Images/12.png" width="624" height="469">
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">We have corrected the viewport artifact without changing the  geometry, material, normals, or wall thickness.</p>
+<p class="MsoNormal">By adjusting the viewport clipping settings, we were able to  eliminate the pink discoloration while retaining our original geometry, glass  material, Solidify modifier, and Face Orientation overlay.</p>
+<p class="MsoNormal">Sometimes the solution to what appears to be a geometry  problem can be found in the viewport settings rather than in the geometry  itself.</p>
+<p class="MsoNormal">&nbsp;</p>
+
+
+
+
+
+</article>
+
+  
+<footer class="footer"> ~ by StarsInDust ~  &#169 2023 –
+<script type="text/javascript" src="../../../../JavaScript/FooterYearlyDate.js">
+</script></footer>
+
+
+  <script type="text/javascript" src="../../../../JavaScript/responsiveImage.js">
+</script>   
+       
+</body>
+</html>
