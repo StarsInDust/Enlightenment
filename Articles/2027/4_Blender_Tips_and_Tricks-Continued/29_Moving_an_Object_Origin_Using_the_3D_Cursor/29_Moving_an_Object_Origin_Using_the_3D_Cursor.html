@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+
+<head>
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Enlightenment</title>
+    
+   <meta name="title" content=" 29 Moving an Object Origin Using the 3D Cursor">
+
+<meta name="author" content="StarsInDust ">
+<meta name="Designer" content="StarsInDust ">
+
+<meta name="keywords" content="Moving an Object Origin Using the 3D Cursor, Blender, 3D Modeling, Animation, Graphic Art "/>
+
+
+<meta name="description" content="This article explains how to Move an Object Origin Using the 3D Cursor in Blender/>
+
+<meta name="category" content="Moving an Object Origin Using the 3D Cursor, Blender, 3D Modeling, Animation, Graphic Art">
+
+<meta name="rating" content="General">
+
+
+<meta name="robots" content="index,follow" />
+
+<meta name="revised" content="Wednesday, December 30, 2026" />
+
+<meta name="url" content="https://starsindust.github.io/Enlightenment/Articles/2027/4_Blender_Tips_and_Tricks-Continued/29_Moving_an_Object_Origin_Using_the_3D_Cursor/29_Moving_an_Object_Origin_Using_the_3D_Cursor.html">
+
+
+
+ 
+ 
+    
+    
+    <link rel="shortcut icon" href="../../../../Images/favicon.ico" type="image/x-icon">
+
+
+    
+
+<link href="../../../../CSS/myStyles.css" rel="stylesheet" type="text/css">
+<link href="../../../../CSS/DarkOnLight.css" rel="stylesheet" type="text/css">
+
+
+<style type="text/css">
+  /* Add custom styles here if needed */
+</style>
+
+
+<style type="text/css">
+<!--
+span.BoldRedChar {
+font-family:"Times New Roman",serif;
+color:red;
+font-weight:bold;
+}
+p.SimpleBlackList {
+margin-right:0in;
+margin-left:75.0pt;
+line-height:normal;
+font-size:12.0pt;
+font-family:"Times New Roman",serif;
+}
+-->
+</style>
+</head>
+
+
+<body>
+
+<div class="wrapper">
+<header class="header">
+    <meta name="description" content="Learn web design fundamentals in this tutorial.">Header</header>
+  
+  <ul class="navigation">
+   <li><a href="../../../../index.html" class="active"title="Home">Home</a></li>
+  <li><a href="../../../../Articles-This-Week.html" class="active"title="Articles This Week">&#9729;</a></li>
+  <li><a href="../../../../Articles-By-Year.html" title= "Articles By Year">Articles By Year</a></li>
+  <li><a href="../../../../About.html" title="About">About</a></li>
+</ul>
+
+<div class = "backgroundBlack"> <p class="h2Silver"><span class="h2Gold"><span class="h2Gold">~Articles This Week~</span></span></p></div>
+
+<article class="main">
+  
+  
+  
+  <!--Main Article -->
+  
+  <p class="h2Black" >~29 Moving an Object Origin Using the 3D Cursor~</p>
+  
+  
+  <p class="author">By StarsInDust</p> 
+  
+   <p class="articleDate" style="text-align:right" >3/29/2027</p>
+   
+<p>&nbsp;</p>
+<img src="Images/1.png" width="288" height="257">
+<h1><a name="_Hlk246854614" class="h1_Blue">Moving  an Object Origin Using the 3D Cursor</a></h1>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">This is a particularly useful technique because it works with both mesh  and curve objects.</span></p>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Our 3D Cursor is going to serve as a temporary location marker.</span></p>
+<img src="Images/2.png" width="405" height="226">
+<p>The origin in our object is positioned in the center of our object by  default, but if it would remain there the entire object would spin around that  point. In our case, that is not what we want to happen. We want to move our  origin to the bottom of the object, so that the object rotates left and right,  and does not spin around in a circle. </p>
+<p>The object uses the point of origin to decide how the object will rotate. </p>
+<p>&nbsp;</p>
+<h1 class="h1_Blue">Bezier Curve</h1>
+<p class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">In this case our object was created from a Bezier curve, we can use its  bottom control point to establish a precise location.</span></p>
+<ol start="1" type="1">
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">With the object       selected, press <strong>Tab</strong> to enter Edit Mode.</span></li>
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Press <strong>Alt +       A</strong> to deselect all control points.</span></li>
+  <li class="MsoNormal" style="line-height:normal;"><span style="font-family:'Times New Roman',serif; font-size:12.0pt; ">Select only the       bottom Bezier control point, not its handles.</span></li>
+</ol>
+<p class="MsoNormal">&nbsp;</p>
+<img src="Images/3.png" width="211" height="258">
+<h2 class="h1_Blue">Send the 3D Cursor to our selected point</h2>
+<p class="MsoNormal">While remaining in <strong>Edit Mode</strong>, hover over the 3D  Viewport and press <strong>Shift + S</strong>.</p>
+<p class="MsoNormal">This opens Blender's Snap pie menu.</p>
+<p class="MsoNormal"><span style="color:#2F5496; ">                                   </span></p>
+<p class="MsoNormal">&nbsp;</p>
+<img src="Images/4.png" width="467" height="630">
+<h1 class="h1_Blue">Move the Origin to the 3D Cursor</h1>
+<p class="MsoNormal">Now comes the main reason for this tutorial in the first  place. Moving our <strong>point of origin</strong>. We just set up our cursor position,  so the origin would understand where it needs to go.  </p>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="line-height:115%; font-size:12.0pt; ">Watch it</span></span>, for this  part to work, you will need to return to <strong>OBJECT MODE</strong></p>
+<p class="MsoNormal"><strong>&nbsp;</strong></p>
+<ol style="margin-top:0in;" start="1" type="1">
+  <li class="MsoNormal" style="margin-bottom:0in;">Press <strong>Tab</strong> to return to <strong>Object Mode</strong>.</li>
+</ol>
+<p class="MsoNormal" style="margin-bottom:0in;">&nbsp;</p>
+<img src="Images/5.png" width="199" height="129">
+<ol style="margin-top:0in;" start="2" type="1">
+  <li class="MsoNormal" style="margin-bottom:0in;">Right-click on our selected flame.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Hover over <strong>Set Origin</strong>.</li>
+  <li class="MsoNormal" style="margin-bottom:0in;">Choose <strong>Origin to 3D Cursor</strong>.</li>
+</ol>
+<img src="Images/6.png" width="469" height="305">
+<p class="MsoNormal"><strong><span style="line-height:115%; font-family:'Calibri Light',sans-serif; font-size:14.0pt; color:#2F5496; ">Checking the Transform Pivot Point</span></strong></p>
+<p class="MsoNormal">After relocating the object's origin, check the Transform  Pivot Point setting. If it is currently set to 3D Cursor, change it to Median  Point before resizing the object.</p>
+<p class="MsoNormal">&nbsp;</p>
+<img src="Images/7.png" width="411" height="373">
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal">In our example, the object's origin is positioned near its  center. However, we want our flame to sway from its base rather than rotate  around its center.</p>
+<p class="MsoNormal">By relocating the origin to the bottom of the object, we can  establish a more suitable point for rotation. With the appropriate Transform  Pivot Point setting, our flame can now rotate around its base.</p>
+<img src="Images/8.png" width="572" height="471">
+<p class="MsoNormal">&nbsp;</p>
+<p class="MsoNormal"><span class="BoldRedChar"><span style="font-size:12.0pt; ">Watch it,</span></span> moving the  object's origin to the 3D Cursor does not automatically change the Transform  Pivot Point. These are two independent settings.</p>
+<p class="MsoNormal">&nbsp;</p>
+<h1 class="h1_Blue">Changing the Point of Origin on a Mesh Object</h1>
+<p class="MsoNormal">This could be done just as easily on a mesh object. It does  not need to be a Bezier curve. </p>
+<img src="Images/9.png" width="237" height="202">
+<p class="SimpleBlackList" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:75.0pt;">1. Enter Edit Mode.</p>
+<p class="SimpleBlackList" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:75.0pt;">2. Switch to Vertex Select mode.</p>
+<p class="SimpleBlackList" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:75.0pt;">3. Press Alt + A to deselect all vertices.</p>
+<p class="SimpleBlackList" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:75.0pt;">4. Select the vertex you wish to move the cursor to.</p>
+<p class="SimpleBlackList" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:75.0pt;">5. Press Shift + S and choose Cursor to Selected.</p>
+<p class="SimpleBlackList" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:75.0pt;">&nbsp;</p>
+<p class="SimpleBlackList" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:75.0pt;">&nbsp;</p>
+<img src="Images/10.png" width="238" height="209">
+<p class="SimpleBlackList" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:75.0pt;">&nbsp;</p>
+<p class="SimpleBlackList" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:75.0pt;">&nbsp;</p>
+<p class="SimpleBlackList" style="margin-top:0in;margin-right:0in;margin-bottom:0in;margin-left:.25in;">                     6. Return to <strong>Object Mode</strong>.</p>
+<p class="SimpleBlackList" style="margin:0in;">                           7. Move Origin to Cursor (Right- Click  Menu)</p>
+<img src="Images/11.png" width="234" height="203">
+<p class="MsoNormal">&nbsp;</p>
+
+
+
+
+
+</article>
+
+  
+<footer class="footer"> ~ by StarsInDust ~  &#169 2023 –
+<script type="text/javascript" src="../../../../JavaScript/FooterYearlyDate.js">
+</script></footer>
+
+
+  <script type="text/javascript" src="../../../../JavaScript/responsiveImage.js">
+</script>   
+       
+</body>
+</html>
